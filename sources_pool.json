@@ -2408,5 +2408,15 @@
     "name": "https://designshidai.com/tag/%e4%b8%8b%e8%bd%bd",
     "url": "https://designshidai.com/tag/%e4%b8%8b%e8%bd%bd",
     "src": "external"
+  },
+  "https://designshidai.com/29150.html": {
+    "name": "https://designshidai.com/29150.html",
+    "url": "https://designshidai.com/29150.html",
+    "src": "external"
+  },
+  "https://designshidai.com/wp-content/themes/123one/css/dsd-base.min.css?ver=1795854201": {
+    "name": "https://designshidai.com/wp-content/themes/123one/css/dsd-base.min.css?ver=1795854201",
+    "url": "https://designshidai.com/wp-content/themes/123one/css/dsd-base.min.css?ver=1795854201",
+    "src": "external"
   }
 }

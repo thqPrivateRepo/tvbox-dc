@@ -45,10 +45,6 @@
       "url": "https://clun.top/fun.json"
     },
     {
-      "name": "大嗷呜",
-      "url": "https://9763.kstore.vip/aowu.json"
-    },
-    {
       "name": "小盒子4K",
       "url": "http://xhztv.top/4k.json"
     },
@@ -63,6 +59,10 @@
     {
       "name": "牛二",
       "url": "https://9280.kstore.space/newwex.json"
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "https://6800.kstore.vip/fish.json"
     }
   ],
   "urls": [
@@ -111,10 +111,6 @@
       "name": "clun-fun"
     },
     {
-      "url": "https://9763.kstore.vip/aowu.json",
-      "name": "大嗷呜"
-    },
-    {
       "url": "http://xhztv.top/4k.json",
       "name": "小盒子4K"
     },
@@ -129,6 +125,10 @@
     {
       "url": "https://9280.kstore.space/newwex.json",
       "name": "牛二"
+    },
+    {
+      "url": "https://6800.kstore.vip/fish.json",
+      "name": "摸鱼儿"
     }
   ]
 }
