@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T07:05:46.368Z",
-  "count": 114,
-  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261129/5kPQ/0X0/11291910.png;md5;3869d9bafa3b567870dcd038b0ed336b",
+  "updated": "2026-12-02T13:58:55.314Z",
+  "count": 117,
+  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261202/9Eq5/0X0/12022156.png;md5;bfdac9a726aa47271524507d0e62b8e7",
   "extra": {
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
@@ -730,6 +730,24 @@
       "timeout": 60
     },
     {
+      "key": "八零",
+      "name": "八零 • 4K",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": [
+          "https://woog.nxog.eu.org",
+          "https://ogkk.nxog.eu.org",
+          "https://woog.430520.xyz"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "虎斑",
       "name": "虎斑 • 4K",
       "type": 3,
@@ -780,13 +798,40 @@
       "timeout": 60
     },
     {
+      "key": "七味",
+      "name": "七味 • 4K",
+      "type": 3,
+      "api": "csp_Qiwei",
+      "searchable": 1,
+      "quickSearch": 0,
+      "ext": {
+        "site": [
+          "https://www.75avi.com",
+          "https://www.75mkv.com",
+          "https://www.75dvd.com",
+          "https://www.75film.com",
+          "https://www.75dyw.com"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "立播",
+      "name": "立播 • 4K",
+      "type": 3,
+      "api": "csp_Libvio",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "https://www.libvio.to",
+      "timeout": 60
+    },
+    {
       "key": "搬运",
       "name": "搬运 • 4K",
       "type": 3,
       "api": "csp_BanYunDao",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60
     },
     {
@@ -796,7 +841,6 @@
       "api": "csp_4KZhinan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://4kzn.cc"
@@ -811,7 +855,6 @@
       "api": "csp_4KZhinan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://4kxc.com"
@@ -826,7 +869,6 @@
       "api": "csp_HDmoli",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "site": [
           "https://www.hdmoli.me",
@@ -842,7 +884,6 @@
       "api": "csp_AiPan",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60
     },
     {
@@ -852,7 +893,6 @@
       "api": "csp_Yidong4K",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
       "timeout": 60
     },
     {
