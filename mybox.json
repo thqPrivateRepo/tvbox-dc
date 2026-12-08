@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg;md5;3d05302028877115c7469a681efba898",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
   "sites": [
     {
       "key": "Douban",
@@ -14,7 +14,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261206】🐮",
+      "name": "🐮【更新日期:20261208】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -417,14 +417,6 @@
       "name": "🐳斗鱼┃直播🐳",
       "type": 3,
       "api": "csp_LiveAiDouYuGuard",
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
-      "key": "LiveAiBiLi",
-      "name": "🅱️哔哩┃直播🅱️",
-      "type": 3,
-      "api": "csp_LiveAiBiLiGuard",
       "searchable": 1,
       "changeable": 0
     },
@@ -1978,7 +1970,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix AI>",
+      "name": "片单┃ <修复嘟嘟>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -2882,21 +2874,7 @@
       "quickSearch": 1,
       "ext": {
         "site": [
-          "https://4kzn.cc"
-        ]
-      },
-      "timeout": 60
-    },
-    {
-      "key": "小丑",
-      "name": "小丑 • 4K",
-      "type": 3,
-      "api": "csp_4KZhinan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "site": [
-          "https://4kxc.com"
+          "https://4kzn.com"
         ]
       },
       "timeout": 60
