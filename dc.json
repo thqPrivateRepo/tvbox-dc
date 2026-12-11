@@ -37,10 +37,6 @@
       "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
     },
     {
-      "name": "PG",
-      "url": "https://www.252035.xyz/p/jsm.json"
-    },
-    {
       "name": "clun-fun",
       "url": "https://clun.top/fun.json"
     },
@@ -63,6 +59,10 @@
     {
       "name": "ls660飞猫",
       "url": "https://www.ls660.com/TV/feimao.json"
+    },
+    {
+      "name": "大嗷呜",
+      "url": "https://9763.kstore.vip/aowu.json"
     }
   ],
   "urls": [
@@ -103,10 +103,6 @@
       "name": "noimank"
     },
     {
-      "url": "https://www.252035.xyz/p/jsm.json",
-      "name": "PG"
-    },
-    {
       "url": "https://clun.top/fun.json",
       "name": "clun-fun"
     },
@@ -129,6 +125,10 @@
     {
       "url": "https://www.ls660.com/TV/feimao.json",
       "name": "ls660飞猫"
+    },
+    {
+      "url": "https://9763.kstore.vip/aowu.json",
+      "name": "大嗷呜"
     }
   ]
 }
