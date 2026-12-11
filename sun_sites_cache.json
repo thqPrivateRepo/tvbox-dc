@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T06:19:33.283Z",
-  "count": 112,
-  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261208/W0ti/0X0/12081746.png;md5;32b8a984bb4b303504fcf552c76fbbfc",
+  "updated": "2026-12-11T08:08:08.571Z",
+  "count": 111,
+  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261211/zsK1/0X0/12111105.png;md5;ace1ab7192d06f9b897e6da908d2aa63",
   "extra": {
     "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
@@ -282,13 +282,6 @@
       "name": "本地 • 视频",
       "type": 3,
       "api": "csp_LocalFile"
-    },
-    {
-      "key": "预告",
-      "name": "新片 • 预告",
-      "type": 3,
-      "api": "csp_YGP",
-      "searchable": 0
     },
     {
       "key": "热播影视",
@@ -829,6 +822,24 @@
       "timeout": 60
     },
     {
+      "key": "泡沫",
+      "name": "泡沫 • 4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom",
+          "https://pomo4k.mom",
+          "https://www.omo1.cc",
+          "https://www.omo2.cc",
+          "https://www.omo3.cc"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "爱盼",
       "name": "爱盼 • 4K",
       "type": 3,
@@ -986,13 +997,6 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-    },
-    {
-      "key": "骚火影视",
-      "name": "骚火 • 影视",
-      "type": 3,
-      "api": "csp_SaoHuo",
-      "ext": "https://shdy5.us"
     },
     {
       "key": "爱看机器人",
