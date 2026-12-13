@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg;md5;0820e221d17afac4239893ffea24e065",
   "sites": [
     {
       "key": "Douban",
@@ -14,7 +14,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261208】🐮",
+      "name": "🐮【更新日期:20261213】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -2507,7 +2507,7 @@
       "type": 3,
       "api": "csp_AppV7",
       "ext": {
-        "host": "http://app2.dsx.ac/ndsx.php",
+        "host": "http://appp.dsx.ac/ndsx.php",
         "version": "4.0.6",
         "version_number": "4006",
         "pk_id": "com.qdsj.zxt.hzjc",
@@ -4924,135 +4924,6 @@
       "ext": "./market.json"
     },
     {
-      "key": "living",
-      "name": "🐼┃游戏┃直播",
-      "type": 3,
-      "api": "csp_Living",
-      "playerType": 2,
-      "ext": "https://bt.muxia.fun"
-    },
-    {
-      "key": "csp_Netfixtv",
-      "name": "💌┃️至臻┃影视",
-      "type": 3,
-      "api": "csp_Duopan",
-      "filterable": 1,
-      "ext": {
-        "site_urls": [
-          "http://xiaomi666.fun",
-          "https://zhizhen1.top",
-          "https://mihdr.top",
-          "https://www.mihdr.top",
-          "http://www.miqk.cc",
-          "https://www.zhizhenpan.fun"
-        ],
-        "url_key": "Netfixtv2",
-        "threadinfo": {
-          "chunksize": 512,
-          "threads": 16
-        }
-      }
-    },
-    {
-      "key": "猫抓",
-      "name": "🐱┃猫抓┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://www.mfsp4k.top|1234567887654321"
-    },
-    {
-      "key": "仓鼠",
-      "name": "🐹┃耗子┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "http://xywlkj.oss-cn-beijing.aliyuncs.com/wp-content/uploads/2024/12/1.txt|xmyxmyxywlkjxywl"
-    },
-    {
-      "key": "黑猫",
-      "name": "🐼┃黑猫┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "http://app1-0-0.87333.cc|VwsHxkCViDXEExWa"
-    },
-    {
-      "key": "优优",
-      "name": "💯┃优优┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://ios.hgyx.vip|062dec75d039980e"
-    },
-    {
-      "key": "兔子",
-      "name": "🐇┃兔子┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://dyyztvappapigoodgx.68.gy:12689/ciwk28vu38io8/apiurl.txt|dyyztvapiappyyds"
-    },
-    {
-      "key": "永永",
-      "name": "♾️┃永永┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://bind.315999.xyz/89.txt|#getapp@TMD@2025|120"
-    },
-    {
-      "key": "云云",
-      "name": "☁️┃云云┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "http://ys.qist.top|2SWSPFxugBLPPOKo"
-    },
-    {
-      "key": "csp_Wwys",
-      "name": "🌾️┃农民┃影视",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://www.wwgz.cn"
-    },
-    {
-      "key": "csp_Xlys",
-      "name": "🏔️┃修罗┃磁力",
-      "type": 3,
-      "api": "csp_Xlys",
-      "ext": "https://xl01.com.de"
-    },
-    {
-      "key": "csp_LiteApple",
-      "name": "🍎┃苹果┃影视",
-      "type": 3,
-      "api": "csp_LiteApple",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "csp_AppXY",
-      "name": "🎀️┃星牙┃短剧",
-      "type": 3,
-      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/XYDJ.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "📺┃︎剧王┃短剧",
-      "name": "📺┃剧王┃短剧",
-      "type": 3,
-      "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "丫丫",
-      "name": "🐷┃丫丫┃动漫",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "http://tv.yy-fun.cc|qkxnwkfjwpcnwycl"
-    },
-    {
       "name": "更新日期:【侏罗纪】",
       "key": "Y360",
       "type": 3,
@@ -5695,6 +5566,15 @@
       "api": "csp_KafLiveAmns",
       "searchable": 0,
       "quickSearch": 0,
+      "changeable": 1
+    },
+    {
+      "name": "🎉┃影视┃哔哩",
+      "key": "BiliYs",
+      "type": 3,
+      "api": "csp_BiliYsAmns",
+      "searchable": 1,
+      "quickSearch": 1,
       "changeable": 1
     },
     {
