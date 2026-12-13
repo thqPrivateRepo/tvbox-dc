@@ -1,5 +1,5 @@
 {
-  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261212/SczR/0X0/12121512.png;md5;368db4a3f4d6d374d13903b7cd34e03f",
+  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261213/0w4j/0X0/12130814.png;md5;2656d2c42dbc2c3a6e0fa432b688375c",
   "sites": [
     {
       "key": "csp_Douban",
@@ -16,7 +16,7 @@
       "name": "配置·中心",
       "type": 3,
       "api": "csp_PanConfigGuard",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg;md5;0820e221d17afac4239893ffea24e065",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -30,7 +30,7 @@
       "name": "我的·网盘",
       "type": 3,
       "api": "csp_MyPanGuard",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/08/a716c5fba0a7500748630f33d94419f7.jpg;md5;c46facad4c413b8e959aeedb1413e1ba",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/12/1abe79877806271570e8c466b5fe3476.jpg;md5;0820e221d17afac4239893ffea24e065",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -307,7 +307,7 @@
       "type": 3,
       "api": "csp_AppV7",
       "ext": {
-        "host": "http://app2.dsx.ac/ndsx.php",
+        "host": "http://appp.dsx.ac/ndsx.php",
         "version": "4.0.6",
         "version_number": "4006",
         "pk_id": "com.qdsj.zxt.hzjc",
