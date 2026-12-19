@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/12/18/2dc2895ed77d94cfb368acd4bae8cde7.jpg;md5;eccfaa9c5738fe1b4941586f8558416b",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
   "sites": [
     {
       "key": "Douban",
@@ -14,7 +14,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261218】🐮",
+      "name": "🐮【更新日期:20261219】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -2001,7 +2001,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix夸父 AI 瓜子>",
+      "name": "片单┃ <Fix夸父AI瓜子看球>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -5897,7 +5897,7 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "Supprise0901",
+      "name": "Supprise",
       "type": 0,
       "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
