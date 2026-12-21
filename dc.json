@@ -49,10 +49,6 @@
       "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json"
     },
     {
-      "name": "config",
-      "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
-    },
-    {
       "name": "牛二",
       "url": "https://9280.kstore.space/newwex.json"
     },
@@ -63,6 +59,10 @@
     {
       "name": "大嗷呜",
       "url": "https://9763.kstore.vip/aowu.json"
+    },
+    {
+      "name": "摸鱼儿",
+      "url": "https://6800.kstore.vip/fish.json"
     }
   ],
   "urls": [
@@ -115,10 +115,6 @@
       "name": "宝盒VIP"
     },
     {
-      "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
-      "name": "config"
-    },
-    {
       "url": "https://9280.kstore.space/newwex.json",
       "name": "牛二"
     },
@@ -129,6 +125,10 @@
     {
       "url": "https://9763.kstore.vip/aowu.json",
       "name": "大嗷呜"
+    },
+    {
+      "url": "https://6800.kstore.vip/fish.json",
+      "name": "摸鱼儿"
     }
   ]
 }
