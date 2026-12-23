@@ -1,5 +1,5 @@
 {
-  "spider": "https://cdn.jsdelivr.net/gh/xiaohuya520/tvbox-dc@main/jar/sun_spider.png;md5;7e98618e2c901051171089982f3a564c",
+  "spider": "https://cdn.jsdelivr.net/gh/xiaohuya520/tvbox-dc@main/jar/sun_spider.png;md5;42a519b621f5590c5d8c963b40dcb5b8",
   "sites": [
     {
       "key": "csp_Douban",
@@ -16,7 +16,7 @@
       "name": "配置·中心",
       "type": 3,
       "api": "csp_PanConfigGuard",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -30,7 +30,7 @@
       "name": "我的·网盘",
       "type": 3,
       "api": "csp_MyPanGuard",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -250,6 +250,15 @@
       "filterable": 0
     },
     {
+      "key": "看么",
+      "name": "看么 • APP",
+      "type": 3,
+      "api": "csp_KanJuMe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "咕噜",
       "name": "咕噜 • APP",
       "type": 3,
@@ -438,6 +447,19 @@
         "dataIv": "oW5UxZ5kWVr1DI69",
         "init": "initV122",
         "ua": "okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "星缘",
+      "name": "星梦 • APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://ys.vidz.asia/yz.txt",
+        "dataKey": "29f93259f461f29c",
+        "dataIv": "29f93259f461f29c"
       }
     },
     {
@@ -715,8 +737,8 @@
       "quickSearch": 1,
       "ext": {
         "site": [
-          "https://www.hdmoli.me",
-          "https://www.hdmoli.org"
+          "https://www.hdmoli.com",
+          "https://www.hdmoli.pro"
         ]
       },
       "timeout": 60
