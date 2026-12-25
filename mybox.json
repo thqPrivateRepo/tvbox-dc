@@ -2017,7 +2017,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix所有>",
+      "name": "片单┃ <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
