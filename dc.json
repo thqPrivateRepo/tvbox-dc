@@ -53,16 +53,16 @@
       "url": "https://9280.kstore.space/newwex.json"
     },
     {
-      "name": "ls660飞猫",
-      "url": "https://www.ls660.com/TV/feimao.json"
-    },
-    {
       "name": "大嗷呜",
       "url": "https://9763.kstore.vip/aowu.json"
     },
     {
       "name": "摸鱼儿",
       "url": "https://6800.kstore.vip/fish.json"
+    },
+    {
+      "name": "PG",
+      "url": "https://www.252035.xyz/p/jsm.json"
     }
   ],
   "urls": [
@@ -119,16 +119,16 @@
       "name": "牛二"
     },
     {
-      "url": "https://www.ls660.com/TV/feimao.json",
-      "name": "ls660飞猫"
-    },
-    {
       "url": "https://9763.kstore.vip/aowu.json",
       "name": "大嗷呜"
     },
     {
       "url": "https://6800.kstore.vip/fish.json",
       "name": "摸鱼儿"
+    },
+    {
+      "url": "https://www.252035.xyz/p/jsm.json",
+      "name": "PG"
     }
   ]
 }
